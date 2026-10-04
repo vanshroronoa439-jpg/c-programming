@@ -6,3 +6,6 @@
 /34.exe
 /38.c
 /38.exe
+*.exe
+tempCodeRunner.c
+.vscode/
